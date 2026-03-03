@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>responsive • one‑page site</title>
+  <!-- CSS file linked (separated) -->
+   
+  <link rel="stylesheet" href="style.css">
+  <!--<link rel="stylesheet" href="css/style.css">-->
+  <!-- (inline backup for demo – but file is separate, see folder structure) -->
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container hero__container">
+      <h1 class="hero__title">Build something amazing</h1>
+      <p class="hero__description">
+        A clean, responsive starter – hero, features & contact validation.<br>
+        Designed to adapt perfectly to any screen.
+      </p>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION (minimum 3 blocks) -->
+  <section class="features" id="features">
+    <div class="container features__grid">
+      
+      <article class="feature">
+        <div class="feature__icon">⚡</div>
+        <h2 class="feature__title">Lightning fast</h2>
+        <p class="feature__text">
+          Optimised for performance, loads in a flash and keeps users engaged.
+        </p>
+      </article>
+
+      <article class="feature">
+        <div class="feature__icon">📱</div>
+        <h2 class="feature__title">Mobile first</h2>
+        <p class="feature__text">
+          Fully responsive on all devices – from phones to 4K displays.
+        </p>
+      </article>
+
+      <article class="feature">
+        <div class="feature__icon">🔧</div>
+        <h2 class="feature__title">Clean code</h2>
+        <p class="feature__text">
+          HTML, CSS and JavaScript separated. Easy to customise and extend.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT FORM with JavaScript validation -->
+  <section class="contact" id="contact">
+    <div class="container contact__container">
+      <h2 class="contact__heading">Drop us a line</h2>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form__group">
+          <label for="name" class="form__label">Full name *</label>
+          <input type="text" id="name" class="form__input" placeholder="e.g. Alex Johnson">
+          <span class="form__error" id="nameError"></span>
+        </div>
+
+        <div class="form__group">
+          <label for="email" class="form__label">Email address *</label>
+          <input type="email" id="email" class="form__input" placeholder="hello@domain.com">
+          <span class="form__error" id="emailError"></span>
+        </div>
+
+        <div class="form__group">
+          <label for="message" class="form__label">Message *</label>
+          <textarea id="message" class="form__textarea" rows="4" placeholder="What would you like to say?"></textarea>
+          <span class="form__error" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="form__submit">Send message</button>
+        <p class="form__feedback" id="formFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- simple footer (optional) -->
+  <footer class="footer">
+    <div class="container">
+      <p>It was greated by Thabiso Jack Maeko</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript file linked (separated) -->
+  <script src="js/validation.js"></script>
+  <!-- (inline fallback works, but file is separate: /js/validation.js) -->
+</body>
+</html>
